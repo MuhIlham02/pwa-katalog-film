@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1a1a2e">
+    <meta name="description" content="Katalog Film - PWA Sederhana">
+    <title>Katalog Film - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="images/icons/icon-192.png">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🎬 FilmKu</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="pages/movies.html">Film</a></li>
+                <li><a href="pages/profile.html">Profil</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Selamat Datang di Katalog Film</h2>
+            <p>Temukan koleksi film favoritmu disini!</p>
+            <a href="pages/movies.html" class="btn">Lihat Film</a>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="info-section">
+        <div class="container">
+            <h3>Tentang Aplikasi</h3>
+            <div class="info-cards">
+                <div class="card">
+                    <div class="card-icon">📱</div>
+                    <h4>PWA Ready</h4>
+                    <p>Dapat diinstall di perangkat Anda</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📶</div>
+                    <h4>Offline Support</h4>
+                    <p>Tetap bisa diakses tanpa internet</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h4>Cepat & Ringan</h4>
+                    <p>Loading cepat dan hemat data</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Katalog Film PWA. All rights reserved.</p>
+    </footer>
+
+    <!-- Install Button (akan muncul otomatis) -->
+    <button id="installBtn" class="install-btn" style="display: none;">
+        📥 Install Aplikasi
+    </button>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

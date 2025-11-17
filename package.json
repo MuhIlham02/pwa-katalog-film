@@ -1,0 +1,21 @@
+{
+  "name": "pwa-katalog-film",
+  "version": "1.0.0",
+  "description": "PWA Katalog Film Sederhana",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "pwa",
+    "film",
+    "catalog"
+  ],
+  "author": "Muhammad Ilham",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
